@@ -17,4 +17,6 @@ UI/UX Otimizada: Um painel de configurações (Menu) moderno, leve e que não in
 Segurança e Estabilidade:
 Projetado para ser indetectável pelas verificações de rotina, mantendo a integridade do seu sistema. As configurações são salvas automaticamente para que você não perca seus ajustes a cada reinicialização.
 
+*PARA OBTER UMA KEY ENTRE EM CONTATO NO INSTAGRAM OU DISCORD - DC: samuxxc_
+
 <img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/7a1d8592-f938-4aa4-b60f-2a6fc881cf94" />
