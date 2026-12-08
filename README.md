@@ -1,0 +1,20 @@
+CS2 PRIV8: Controle Total em um Painel Otimizado
+
+Tenha a vantagem definitiva no CS2 com uma solução completa que une performance bruta e uma interface de controle impecável. O nosso painel foi desenhado para ser rápido, estável e visualmente limpo, permitindo que você ajuste cada detalhe do seu gameplay em tempo real, sem precisar fechar o jogo ou perder FPS.
+
+O que está incluso:
+
+4imbot Configurável: Ajuste fino de FOV, Smoothing, Bone Priority (Cabeça, Pescoço, Peito) e Humanização para deixar seus traços totalmente naturais.
+
+ESP Completo (Visuals): Identifique inimigos através das paredes com precisão. Controle a exibição de Box, Nome, Arma, Distância, Vida e status de Armadura.
+
+Radar H4ck: Tenha a visão total do mapa sem precisar ficar olhando para o radar tradicional. Saiba exatamente onde os inimigos estão e para onde estão indo.
+
+Keybinds Dinâmicos: Ative e desative funções específicas usando teclas de atalho no teclado ou até mesmo botões do mouse, sem precisar abrir o menu do jogo.
+
+UI/UX Otimizada: Um painel de configurações (Menu) moderno, leve e que não interfere na sua visão do jogo ou no desempenho da sua máquina.
+
+Segurança e Estabilidade:
+Projetado para ser indetectável pelas verificações de rotina, mantendo a integridade do seu sistema. As configurações são salvas automaticamente para que você não perca seus ajustes a cada reinicialização.
+
+<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/7a1d8592-f938-4aa4-b60f-2a6fc881cf94" />
