@@ -23,3 +23,6 @@ Projetado para ser indetectável pelas verificações de rotina, mantendo a inte
 <img width="1024" height="768" alt="cs2_WiTMPirOqZ" src="https://github.com/user-attachments/assets/9f623cb9-a2d7-43ac-8ac8-3f62ac799202" />
 
 <img width="1024" height="768" alt="cs2_WtFim4BYG1" src="https://github.com/user-attachments/assets/2a330f5b-9158-433d-a749-9f4229e0b36d" />
+
+<img width="1024" height="768" alt="cs2_pkAsHD4YSF" src="https://github.com/user-attachments/assets/57a542ad-327c-415b-823d-7c95ecbc93e1" />
+
