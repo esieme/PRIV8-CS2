@@ -19,7 +19,6 @@ Projetado para ser indetectável pelas verificações de rotina, mantendo a inte
 
 **PARA OBTER UMA KEY ENTRE EM CONTATO NO INSTAGRAM OU DISCORD - DC: samuxxc_**
 
-<img width="1024" height="728" alt="Discord_cDxhGJEUpE" src="https://github.com/user-attachments/assets/01e3416e-cb33-4ec2-b0fa-68850cad5bd6" />
 
 <img width="1024" height="768" alt="cs2_WiTMPirOqZ" src="https://github.com/user-attachments/assets/9f623cb9-a2d7-43ac-8ac8-3f62ac799202" />
 
