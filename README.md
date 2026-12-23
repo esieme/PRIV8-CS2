@@ -19,13 +19,12 @@ Projetado para ser indetectável pelas verificações de rotina, mantendo a inte
 
 **PARA OBTER UMA KEY ENTRE EM CONTATO NO INSTAGRAM OU DISCORD - DC: samuxxc_**
 
+<img width="1024" height="768" alt="cs2_oj5TKcCjCi" src="https://github.com/user-attachments/assets/ff1948df-efb5-406e-a19d-f29b161b258f" />
 
-<img width="1024" height="768" alt="cs2_WiTMPirOqZ" src="https://github.com/user-attachments/assets/9f623cb9-a2d7-43ac-8ac8-3f62ac799202" />
+<img width="1024" height="768" alt="cs2_dxM4EH2HXE" src="https://github.com/user-attachments/assets/0d013553-4996-4355-a2d7-125a83e9b56d" />
 
-<img width="1024" height="768" alt="cs2_WtFim4BYG1" src="https://github.com/user-attachments/assets/2a330f5b-9158-433d-a749-9f4229e0b36d" />
+<img width="1024" height="768" alt="cs2_VrH35nwfik" src="https://github.com/user-attachments/assets/c61b8d90-02e8-46c0-ba88-d4751831c0fb" />
 
-<img width="1024" height="768" alt="cs2_pkAsHD4YSF" src="https://github.com/user-attachments/assets/57a542ad-327c-415b-823d-7c95ecbc93e1" />
+<img width="1024" height="768" alt="MrtZgEdY0l" src="https://github.com/user-attachments/assets/6289dff3-2138-42d8-946f-cb47d15e2811" />
 
-<img width="1024" height="768" alt="cs2_rarOmS85Wm" src="https://github.com/user-attachments/assets/7dce7723-01aa-4171-82be-fb6b19172054" />
-
-
+<img width="1024" height="768" alt="cs2_4OTlZBMos1" src="https://github.com/user-attachments/assets/1c31094c-473e-4813-a3f4-91d2723bca49" />
