@@ -1,5 +1,7 @@
 # PRIV8 — by @dev_esieme
 
+# PRIV8 — by @dev_esieme
+
 Lista de todas as funções do painel. Tecla padrão do menu: `-` (pode ser trocada em **Setting**).
 
 Todas as teclas abaixo são os valores padrão e podem ser trocadas no próprio painel (botão da tecla → pressione a nova tecla).
@@ -55,6 +57,27 @@ Todas as teclas abaixo são os valores padrão e podem ser trocadas no próprio 
 ### ESP Options
 Box, BoxFilled, Line (linha até o jogador), Skeleton, HealthBar, Name, Distance, Weapon.
 
+| Função | O que faz |
+|---|---|
+| **Armor Bar** | Barra azul de colete do lado direito da box. (novo, vindo do ColdestCS2) |
+| **Ammo** | Mostra a munição do pente ao lado do nome da arma. (novo) |
+| **Head Dot** | Ponto vermelho na cabeça do inimigo. (novo) |
+| **Flags** | Texto ao lado da box: dinheiro, kevlar/capacete (K/HK), defuser, SCOPED, RELOADING, FLASHED, DEFUSING. (novo) |
+| **Offscreen Arrow** | Seta na borda da mira apontando para inimigos fora da tela, com distância. Slider Arrow Radius. (novo) |
+
+### World ESP (dentro de ESP Options)
+| Função | O que faz |
+|---|---|
+| **Dropped Weapons** | Nome das armas jogadas no chão e C4 solta. |
+| **Grenades** | HE/flash/smoke/molotov/decoy no ar, com arco do tempo do pavio. |
+| **Smoke Radius** | Círculo do raio da smoke com contagem regressiva (aproximada). |
+| **Molotov Radius** | Círculos do fogo com contagem regressiva (aproximada). |
+| **Grenade Warning** | Aviso no topo da tela quando uma granada inimiga está perto. |
+| **Hostages** | Marca os reféns. |
+| World Distance | Distância máxima desses itens (10–200 m). |
+
+O radar é circular; posição e tamanho ajustáveis nos sliders RadarX/RadarY/RadarSize. O ESP continua funcionando com você morto e o Team ESP mostra aliados.
+
 ### ESP Setting
 | Função | O que faz |
 |---|---|
@@ -74,6 +97,7 @@ Cores de Enemy, AimTarget, Team e Shadow; alpha Global e Shadow.
 |---|---|
 | **C4 Timer** | Mostra o tempo da bomba plantada e se dá para defusar a tempo. |
 | **C4 Location** | Marca a localização da bomba na tela. |
+| **C4 Carrier** | Mostra qual TR está carregando a bomba: card "BOMB CARRIER" com o nome no canto superior esquerdo e tag vermelha "C4" sobre a cabeça dele. (novo, não testado em partida) |
 
 ### Player
 | Função | O que faz |
@@ -84,6 +108,9 @@ Cores de Enemy, AimTarget, Team e Shadow; alpha Global e Shadow.
 | **Noclip (7s)** | Atravessa paredes por 7 segundos. Tecla padrão: `N`. |
 | **Air Strafe** | No ar, pressiona A/D para você seguindo o movimento do mouse. |
 | **Rapid Fire** | Segure a tecla para clicar o mais rápido que a arma permite. Tecla padrão: `X`. Rate 25–200 ms. |
+| **Slow Walk** | Segurando `Shift`, limita sua velocidade (10–130). Só funciona em servidor local / com sv_cheats, como o Speed Boost. (novo) |
+| **Anti AFK** | Mexe o mouse 1 pixel a cada 25 s parado, com o CS2 em foco. (novo) |
+| **Hit Marker / Hit Damage / Hit Sound** | X na mira, número de dano flutuante e bip quando você acerta. Detecção pelo dano acumulado da partida. Duração 200–2000 ms. (novo, não testado) |
 
 ### View
 | Função | O que faz |
@@ -104,6 +131,9 @@ Tudo desenhado só na sua tela. Ninguém mais vê.
 | **Time of day** | Default / Day / Night. Mexe na iluminação do mapa (céu, exposição). |
 | **Night Darkness** | Escuridão da noite desenhada por cima da tela (0–95%). Padrão 80%. |
 | **Weather** | None / Rain / Snow. Chuva ou neve desenhadas no overlay. |
+| **Stars (night)** | Estrelas piscando no céu quando está em Night. (novo) |
+| **Lightning** | Raios com flash na tela a cada X segundos (2–30). (novo) |
+| **Vignette** | Escurece as bordas da tela (0–100%). (novo) |
 
 ---
 
@@ -113,6 +143,10 @@ Tudo desenhado só na sua tela. Ninguém mais vê.
 | Função | O que faz |
 |---|---|
 | Crosshair | Liga a mira customizada. |
+| **Recoil Crosshair** | Anel que mostra para onde as balas vão durante o spray. Posição aproximada. (novo) |
+| **Watermark** | Etiqueta PRIV8 + FPS no canto superior direito. (novo) |
+| **Keybind List** | Card à esquerda (abaixo do radar) com as funções ligadas e suas teclas. (novo) |
+| **Sniper Crosshair** | Mira pequena ao segurar AWP/Scout/auto-sniper sem scope. (novo) |
 | MaxFramerate | Limite de FPS do overlay (30–500). |
 
 ### Crosshair
@@ -134,8 +168,13 @@ Fecha o programa.
 - O painel só reage quando o CS2 é a janela em foco.
 
 ## Não funciona / removido
-- **Skin Changer**: removido. Não conseguimos fazer as skins aparecerem visualmente de fora do jogo, mais seguro não ter.
+- **Do ColdestCS2 não portado** (precisam rodar dentro do jogo): skins/inventário, chams/glow, ambiente, viewmodel/aspect, tracers, auto buy/accept, rage/anti-aim. Edge Jump também não dá de fora.
+- **Skin Changer**: removido. Não conseguimos fazer as skins aparecerem visualmente de fora do jogo.
 - **Chuva/neve reais do mapa**: o mapa não tem esse efeito para ligar, por isso a chuva e a neve são desenhadas por cima da tela.
+
+## Ainda sem teste completo em partida real
+Bhop com Alt, Speed Boost, TriggerBot em luta real, FOV, C4 Timer/Location, Noclip, Air Strafe, Rapid Fire, No Recoil e o modo Day/Night.
+
 
 **PARA OBTER UMA KEY ENTRE EM CONTATO NO INSTAGRAM OU DISCORD - DC: samuxxc_**
 
