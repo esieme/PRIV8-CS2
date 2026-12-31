@@ -165,14 +165,6 @@ Fecha o programa.
 - Contador de FPS no canto superior esquerdo.
 - O painel só reage quando o CS2 é a janela em foco.
 
-## Não funciona / removido
-- **Do ColdestCS2 não portado** (precisam rodar dentro do jogo): skins/inventário, chams/glow, ambiente, viewmodel/aspect, tracers, auto buy/accept, rage/anti-aim. Edge Jump também não dá de fora.
-- **Skin Changer**: removido. Não conseguimos fazer as skins aparecerem visualmente de fora do jogo.
-- **Chuva/neve reais do mapa**: o mapa não tem esse efeito para ligar, por isso a chuva e a neve são desenhadas por cima da tela.
-
-## Ainda sem teste completo em partida real
-Bhop com Alt, Speed Boost, TriggerBot em luta real, FOV, C4 Timer/Location, Noclip, Air Strafe, Rapid Fire, No Recoil e o modo Day/Night.
-
 
 **PARA OBTER UMA KEY ENTRE EM CONTATO NO INSTAGRAM OU DISCORD - DC: samuxxc_**
 
