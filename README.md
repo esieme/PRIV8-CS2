@@ -1,7 +1,5 @@
 # PRIV8 — by @dev_esieme
 
-# PRIV8 — by @dev_esieme
-
 Lista de todas as funções do painel. Tecla padrão do menu: `-` (pode ser trocada em **Setting**).
 
 Todas as teclas abaixo são os valores padrão e podem ser trocadas no próprio painel (botão da tecla → pressione a nova tecla).
