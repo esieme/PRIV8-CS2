@@ -95,7 +95,7 @@ Cores de Enemy, AimTarget, Team e Shadow; alpha Global e Shadow.
 |---|---|
 | **C4 Timer** | Mostra o tempo da bomba plantada e se dá para defusar a tempo. |
 | **C4 Location** | Marca a localização da bomba na tela. |
-| **C4 Carrier** | Mostra qual TR está carregando a bomba: card "BOMB CARRIER" com o nome no canto superior esquerdo e tag vermelha "C4" sobre a cabeça dele. (novo, não testado em partida) |
+| **C4 Carrier** | Mostra qual TR está carregando a bomba: card "BOMB CARRIER" com o nome no canto superior esquerdo e tag "C4" sobre a cabeça dele. (novo) |
 
 ### Player
 | Função | O que faz |
